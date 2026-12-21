@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahjr8224-hub.github.io/manara-riyadh/sitemap.xml
