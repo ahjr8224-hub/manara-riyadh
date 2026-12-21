@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منارة الرؤية الحديثة للزجاج والاستيكرات | الرياض</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0c1117;
+      --surface: #131b24;
+      --text: #f3f6f9;
+      --muted: #a6b4c2;
+      --accent: #38bdf8;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Cairo", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+    .container { width: min(1200px, 92%); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(12, 17, 23, 0.92);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 10px 16px; border-radius: 10px; font-weight: 700; text-decoration: none;
+    }
+    .btn-wa { background: #16a34a; color: #fff; }
+    .btn-call { background: #1e293b; color: #fff; border: 1px solid var(--border); }
+    .hero { padding: 36px 0 16px; }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 3.5vw, 2.3rem); }
+    .hero p { margin: 0; color: var(--muted); }
+    .filters { display: flex; gap: 8px; overflow-x: auto; padding: 14px 0 24px; }
+    .filter-btn {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 999px; font-family: inherit; font-weight: 700; cursor: pointer; white-space: nowrap;
+    }
+    .filter-btn.active { background: var(--accent); color: #081018; border-color: var(--accent); }
+    section { margin-bottom: 36px; }
+    section h2 { margin: 0 0 12px; font-size: 1.25rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+    }
+    .card img {
+      width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block;
+      pointer-events: none; -webkit-user-drag: none;
+    }
+    .card div { padding: 10px 12px; font-size: 0.9rem; font-weight: 700; }
+    footer { border-top: 1px solid var(--border); padding: 24px 0 40px; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container row">
+      <div>
+        <strong>منارة الرؤية الحديثة للزجاج والاستيكرات</strong>
+        <div style="font-size:0.82rem;color:#38bdf8;">الرياض — جميع الأحياء</div>
+      </div>
+      <div class="row">
+        <a class="btn btn-call" href="tel:0547975200">اتصال: 0547975200</a>
+        <a class="btn btn-wa" href="https://wa.me/966547975200" target="_blank" rel="noopener">واتساب</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <h1>تركيب زجاج سكريت، صيانة أبواب زجاج، واستيكرات في الرياض</h1>
+      <p>تنفيذ مباشر في مواقع العملاء والمشاريع في جميع أحياء الرياض.</p>
+    </div>
+
+    <div class="filters" id="filters"></div>
+    <div id="sections"></div>
+  </main>
+
+  <footer>
+    <div class="container">منارة الرؤية الحديثة للزجاج والاستيكرات — 0547975200</div>
+  </footer>
+
+  <script>
+    const DATA = [
+      { id: "storefronts", title: "واجهات وأبواب محلات تجارية", files: ["1000112688.jpg","1000112687.jpg","1000112737.jpg","1000112739.jpg","1
